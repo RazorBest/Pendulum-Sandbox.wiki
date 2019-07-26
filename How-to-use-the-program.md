@@ -39,3 +39,13 @@ You can edit 4 variables for each bob:
 You can delete a pendulum or a bob by clicking the 'x' button next to each of them.
 
 You can expand or retract the panes for each pendulum or bob.
+
+## The Toolbar
+
+The Toolbar is the top rectangle which contains some buttons:
+* The cursor buttons - you can change between the cursor modes by clicking them. 
+     If you click on the 'Default Cursor' button, you will be able to create and move pendulums on the Simulation Screen.
+     If you click the 'Cross Cursor', you will be able to move the cartesian plane of the Simulation Sreen
+* The play button - starts the simulation
+* The pause button - pauses the simulation - it freezes the current states of all the pendulums
+* The restart button - restarts the pendulums to their initial states given by the variables in the Explorer
