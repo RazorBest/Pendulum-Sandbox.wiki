@@ -23,3 +23,19 @@ If you want to move a pendulum, drag-and-drop it by clicking everywhere on the p
 You can zoom in our out with your mouse wheel.
 
 You can move through the Simulation Screen by changing your cursor mode. To change the cursor mode from 'Selection' to 'Move', click the cross-shape cursor on the toolbar. If you want to change it back, click on the default cursor on the toolbar. 
+
+## The Explorer
+
+The Explorer is the left side pane.
+
+You can add a new pendulum by clicking the button '+Add Pendulum'. This will create a new pane from which you can add a bob by clicking the 'Add Bob' button.
+
+You can edit 4 variables for each bob:
+* angle (a): the angle in radians which indicates the inclination of the rod
+* mass (m): the mass of the bob
+* length (l): the length of the rod
+* angular speed (v): the speed the pendulum rotates
+
+You can delete a pendulum or a bob by clicking the 'x' button next to each of them.
+
+You can expand or retract the panes for each pendulum or bob.
